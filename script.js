@@ -188,7 +188,7 @@ function initProjectFilters() {
                     card.style.opacity = '0';
                     card.style.transform = 'translateY(20px)';
                     setTimeout(() => {
-                        card.classList.add('hidden');
+                        if(card.style.opacity==='0') card.classList.add('hidden');
                     }, 300);
                 }
             });
