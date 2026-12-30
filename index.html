@@ -1,497 +1,167 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Portfolio of a multi-disciplinary tech professional specializing in data science, backend development, program management, and research. Speaker at tech conferences.">
-    <meta name="keywords"
-        content="data science, backend development, program management, technical writer, tech speaker, portfolio">
-    <meta name="author" content="Damilare Keshinro">
-    <title>Damilare Keshinro | Data, software and security</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Damilare Keshinro — software engineer, data and security practitioner. Explore hands-on projects, model evaluation interests, open-source research, technical writing and speaking.">
+  <meta name="author" content="Damilare Keshinro">
+  <meta name="theme-color" content="#101111">
+  <link rel="canonical" href="https://damilare-keshinro.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Damilare Keshinro | Software, data & security">
+  <meta property="og:description" content="Practical projects, thoughtful research and technical writing.">
+  <meta property="og:url" content="https://damilare-keshinro.netlify.app/">
+  <meta property="og:image" content="https://damilare-keshinro.netlify.app/img/optimized/portrait.webp">
+  <title>Damilare Keshinro | Software, data & security</title>
+  <link rel="icon" type="image/svg+xml" href="img/mark.svg">
+  <link rel="preload" href="fonts/space-grotesk-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Damilare Keshinro","url":"https://damilare-keshinro.netlify.app/","sameAs":["https://github.com/daKeshra","https://www.linkedin.com/in/damilare-keshinro/","https://www.baeldung.com/author/keshradamora"],"knowsAbout":["Software engineering","Data analysis","Cybersecurity","AI model evaluation"]}
+  </script>
 </head>
-
 <body>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <a href="#home" class="navbar-logo">Portfolio</a>
-            <button class="navbar-toggle" id="navbar-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="navbar-menu" id="navbar-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#speaking">Speaking</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="navbar">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="wordmark" href="#home" aria-label="Damilare Keshinro — home"><span class="mark">DK</span><span class="brand-name">Damilare<span> Keshinro</span></span></a>
+    <button class="nav-toggle" id="navbar-toggle" type="button" aria-expanded="false" aria-controls="navbar-menu"><span>Menu</span><span class="hamburger" aria-hidden="true"></span></button>
+    <ul class="nav-links" id="navbar-menu">
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#writing">Writing</a></li>
+      <li><a href="#speaking">Speaking</a></li>
+      <li><a href="#experience">Experience</a></li>
+    </ul>
+    <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero wrap" id="home" aria-labelledby="home-title">
+    <div class="hero-content">
+      <div class="availability"><i aria-hidden="true"></i> Based in Nigeria · Open to work</div>
+      <p class="hero-kicker">Hello, I'm</p>
+      <h1 id="home-title">Damilare<br>Keshinro</h1>
+      <h2>Software, data &amp; security</h2>
+      <p class="hero-description">I’m a computer science graduate working across software development, data science and cybersecurity. My current research interests include AI model evaluation and agent oversight.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↘</span></a><a class="button button-outline" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
+      <div class="hero-links"><a href="https://github.com/daKeshra">GitHub ↗</a><span aria-hidden="true">/</span><a href="https://www.linkedin.com/in/damilare-keshinro/">LinkedIn ↗</a><span aria-hidden="true">/</span><a href="https://www.baeldung.com/author/keshradamora">Baeldung ↗</a></div>
+    </div>
+    <div class="hero-visual">
+      <div class="portrait-card">
+        <div class="portrait-frame"><img src="img/optimized/portrait.webp" width="840" height="840" alt="Portrait of Damilare Keshinro" fetchpriority="high"></div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Hero Section -->
-    <section class="hero section" id="home">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    Hi, I'm <span class="text-gradient">Damilare Keshinro</span>
-                </h1>
-                <p class="hero-subtitle">
-                    Data analysis · Software engineering · Security monitoring
-                </p>
-                <span></span>
-                <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about section" id="about">
-        <div class="container">
-            <div class="section-title">
-                <h2>About Me</h2>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>
-                        I'm a multi-disciplinary tech professional with a passion for solving complex problems
-                        through data-driven insights, robust backend systems, and effective program management.
-                    </p>
-                    <p>
-                        With a strong foundation in research and a proven track record in data science and
-                        software development, I bring a unique perspective to every project. I've had the
-                        privilege of sharing my knowledge as a speaker at various tech conferences and events.
-                    </p>
-                    <p>
-                        My approach combines technical expertise with strategic thinking, enabling me to
-                        deliver solutions that are both innovative and practical. Whether it's building
-                        scalable backend systems, uncovering insights from data, or leading cross-functional
-                        teams, I'm committed to excellence.
-                    </p>
-                </div>
-                <div class="about-image">
-                    <img src="img/dk.png" alt="Professional profile" id="about-img">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="skills section" id="skills">
-        <div class="container">
-            <div class="section-title">
-                <h2>Skills & Expertise</h2>
-            </div>
-            <div class="skills-grid">
-                <!-- Data Science -->
-                <div class="skill-card" data-category="data-science">
-                    <div class="skill-icon">📊</div>
-                    <h3>Data Science</h3>
-                    <p>Extracting insights from complex datasets using advanced analytics and machine learning
-                        techniques.</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <!-- <span class="skill-tag">R</span> -->
-                        <span class="skill-tag">Machine Learning</span>
-                        <span class="skill-tag">TensorFlow</span>
-                        <span class="skill-tag">Pandas</span>
-                        <span class="skill-tag">SQL</span>
-                    </div>
-                </div>
-
-                <!-- Backend Development -->
-                <div class="skill-card" data-category="backend">
-                    <div class="skill-icon">⚙️</div>
-                    <h3>Backend Development</h3>
-                    <p>Building scalable, secure, and high-performance server-side applications and APIs.</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">Django</span>
-                        <span class="skill-tag">FastAPI</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">Flask</span>
-                    </div>
-                </div>
-
-                <!-- Program Management -->
-                <div class="skill-card" data-category="management">
-                    <div class="skill-icon">📋</div>
-                    <h3>Program Management</h3>
-                    <p>Leading cross-functional teams and delivering complex projects on time and within budget.</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Agile</span>
-                        <span class="skill-tag">Scrum</span>
-                        <span class="skill-tag">Stakeholder Management</span>
-                        <span class="skill-tag">Strategic Planning</span>
-                        <span class="skill-tag">Risk Management</span>
-                    </div>
-                </div>
-
-                <!-- Research -->
-                <div class="skill-card" data-category="research">
-                    <div class="skill-icon">🔬</div>
-                    <h3>Research</h3>
-                    <p>Conducting rigorous research and translating findings into actionable insights and innovations.
-                    </p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Experimental Design</span>
-                        <!-- <span class="skill-tag">Statistical Analysis</span> -->
-                        <span class="skill-tag">Academic Writing</span>
-                        <span class="skill-tag">Literature Review</span>
-                    </div>
-                </div>
-
-                <!-- Cloud & DevOps
-                <div class="skill-card" data-category="devops">
-                    <div class="skill-icon">☁️</div>
-                    <h3>Cloud & DevOps</h3>
-                    <p>Deploying and managing applications in cloud environments with CI/CD best practices.</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">AWS</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">Kubernetes</span>
-                        <span class="skill-tag">CI/CD</span>
-                        <span class="skill-tag">Git</span>
-                    </div>
-                </div> -->
-
-                <!-- Communication -->
-                <div class="skill-card" data-category="communication">
-                    <div class="skill-icon">🎤</div>
-                    <h3>Public Speaking</h3>
-                    <p>Delivering engaging presentations and workshops at conferences and corporate events.</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Technical Presentations</span>
-                        <span class="skill-tag">Workshop Facilitation</span>
-                        <span class="skill-tag">Storytelling</span>
-                        <span class="skill-tag">Audience Engagement</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="projects section" id="projects">
-        <div class="container">
-            <div class="section-title">
-                <h2>Featured Projects</h2>
-            </div>
-
-            <div class="project-filters"><button class="filter-btn active" data-filter="all">All 12</button><button class="filter-btn" data-filter="Research">Research</button><button class="filter-btn" data-filter="Security">Security</button><button class="filter-btn" data-filter="Software">Software</button><button class="filter-btn" data-filter="Machine learning">Machine learning</button><button class="filter-btn" data-filter="Analytics">Analytics</button></div><div class="projects-grid"><article class="project-card" data-category="Research">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Clinical research in Africa"><img loading="lazy" src="img/previews/africa-studies.png" alt="Clinical study filters and country rankings across Africa"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>01 / Research</span><strong>27,878 records</strong></div>
- <div class="project-content"><h3>Clinical research in Africa</h3><p>Where do study sites cluster? Compare 54 countries and separate multinational studies from repeated country counts.</p><small>Python / SQLite / JavaScript</small>
- <div class="project-links"><a class="project-link" href="https://dakeshra.github.io/africa-studies/">Live demo ↗</a><a class="project-link" href="https://github.com/daKeshra/africa-studies">Repository ↗</a></div></div></article>
-<article class="project-card" data-category="Research">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Herbarium"><img loading="lazy" src="img/previews/herbarium-atlas.png" alt="Herbarium plant library showing Acacia nilotica and its local names"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>02 / Research</span><strong>196 plant records</strong></div>
- <div class="project-content"><h3>Herbarium: African traditional medicine</h3><p>Search by local plant name, compare 59 essential oil measurements and trace each chemical profile to its published study.</p><small>Python / scikit-learn / JavaScript</small>
- <div class="project-links"><a class="project-link" href="https://dakeshra.github.io/herbarium-atlas/">Live demo ↗</a><a class="project-link" href="https://github.com/daKeshra/herbarium-atlas">GitHub ↗</a></div></div></article>
-<article class="project-card" data-category="Security">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of When three alerts arrive together"><img loading="lazy" src="img/previews/elastic-soc-lab.svg" alt="Two log readers delivered one message 25 minutes and 50 seconds apart"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>03 / Security</span><strong>5 days apart</strong></div>
+  <section class="section wrap" id="projects">
+    <div class="section-heading"><div><h2>Selected projects</h2></div><p>Software, security labs and research projects, with links to the code, demos and findings.</p></div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-btn" type="button" data-filter="Research" aria-pressed="false">Research</button>
+      <button class="filter-btn" type="button" data-filter="Security" aria-pressed="false">Security</button>
+      <button class="filter-btn" type="button" data-filter="Software" aria-pressed="false">Software</button>
+      <button class="filter-btn" type="button" data-filter="Machine learning" aria-pressed="false">Machine learning</button>
+      <button class="filter-btn" type="button" data-filter="Analytics" aria-pressed="false">Analytics</button>
+    </div>
+    <p class="filter-status" aria-live="polite" id="filter-status">Showing all projects</p>
+    <div class="projects-grid">
+<article class="project-card is-featured" data-category="Security">
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of When three alerts arrive together"><img loading="lazy" src="img/previews/elastic-soc-lab.svg" alt="Two log readers delivered one message 25 minutes and 50 seconds apart"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Security</span><strong>5 days apart</strong></div>
  <div class="project-content"><h3>When three alerts arrive together</h3><p>Trace three authentication failures from their original timestamps to Kibana and check for overlapping log readers.</p><small>Elastic / Logstash / ES|QL</small>
  <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/elastic-soc-lab/blob/main/CASE-STUDY.md">Read report ↗</a><a class="project-link" href="https://github.com/daKeshra/elastic-soc-lab">Repository ↗</a></div></div></article>
+<article class="project-card is-featured" data-category="Research">
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Clinical research in Africa"><img loading="lazy" src="img/previews/africa-studies.png" alt="Clinical study filters and country rankings across Africa"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Research</span><strong>27,878 records</strong></div>
+ <div class="project-content"><h3>Clinical research in Africa</h3><p>Where do study sites cluster? Compare 54 countries and separate multinational studies from repeated country counts.</p><small>Python / SQLite / JavaScript</small>
+ <div class="project-links"><a class="project-link" href="https://dakeshra.github.io/africa-studies/">Live demo ↗</a><a class="project-link" href="https://github.com/daKeshra/africa-studies">Repository ↗</a></div></div></article>
 <article class="project-card" data-category="Software">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Two ways to score"><img loading="lazy" src="img/previews/assessment-portfolio.png" alt="Course assessment sliders and a data analytics recommendation"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>04 / Software</span><strong>729 patterns</strong></div>
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Two ways to score"><img loading="lazy" src="img/previews/assessment-portfolio.png" alt="Course assessment sliders and a data analytics recommendation"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Software</span><strong>729 patterns</strong></div>
  <div class="project-content"><h3>Two ways to score</h3><p>Try a course recommendation and a scored exam. See why identical choices require different scoring rules.</p><small>JavaScript / Testing</small>
  <div class="project-links"><a class="project-link" href="https://dakeshra.github.io/assessment-portfolio/">Live demo ↗</a><a class="project-link" href="https://github.com/daKeshra/assessment-portfolio">Repository ↗</a></div></div></article>
-<article class="project-card" data-category="Machine learning">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of MovieLens recommendations"><img loading="lazy" src="img/previews/movielens-recsys.svg" alt="Example cosine similarity matrix for four films"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>05 / Machine learning</span><strong>Item similarity</strong></div>
- <div class="project-content"><h3>MovieLens recommendations</h3><p>Compare movies using shared ratings. A sparse matrix keeps repeat ratings from inflating the scores.</p><small>Python / SciPy / scikit-learn</small>
- <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/movielens-recsys">Repository ↗</a></div></div></article>
-<article class="project-card" data-category="Analytics">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Would you fly again?"><img loading="lazy" src="img/previews/scraping-airline-reviews.svg" alt="Recommendation rates for four airlines"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>06 / Analytics</span><strong>4,527 reviews</strong></div>
- <div class="project-content"><h3>Would you fly again?</h3><p>Compare recommendations with ratings across 25 airlines after reconciling two overlapping exports.</p><small>Python / CSV</small>
- <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/scraping-airline-reviews/blob/main/README.md">Read report ↗</a><a class="project-link" href="https://github.com/daKeshra/scraping-airline-reviews">Repository ↗</a></div></div></article>
-<article class="project-card" data-category="Analytics">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Customer banking activity"><img loading="lazy" src="img/previews/DataAnalytics-Assessment.svg" alt="SQL boundary test with 9.5 monthly transactions"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>07 / Analytics</span><strong>4 SQL reports</strong></div>
- <div class="project-content"><h3>Customer banking activity</h3><p>Identify funded plans, group customers by transaction frequency and explore inactivity and estimated lifetime value.</p><small>MySQL / SQLite fixtures</small>
- <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/DataAnalytics-Assessment">Repository ↗</a></div></div></article>
 <article class="project-card" data-category="Research">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Efik translation quality checks"><img loading="lazy" src="img/previews/Extending-AfriXNLI.svg" alt="Efik split audit flagging a missing prompt ID"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>08 / Research</span><strong>830 prompts</strong></div>
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Efik translation quality checks"><img loading="lazy" src="img/previews/Extending-AfriXNLI.svg" alt="Efik split audit flagging a missing prompt ID"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Research</span><strong>830 prompts</strong></div>
  <div class="project-content"><h3>Efik translation quality checks</h3><p>Audit the structure of the Efik development split in a fork of Tonative Research’s dataset. Flag missing identifiers before joining translations.</p><small>Python / NLP</small>
  <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/Extending-AfriXNLI/blob/main/REPORT.md">Read report ↗</a><a class="project-link" href="https://github.com/daKeshra/Extending-AfriXNLI">Repository ↗</a></div></div></article>
+<article class="project-card" data-category="Research">
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Herbarium"><img loading="lazy" src="img/previews/herbarium-atlas.png" alt="Herbarium plant library showing Acacia nilotica and its local names"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Research</span><strong>196 plant records</strong></div>
+ <div class="project-content"><h3>Herbarium: African traditional medicine</h3><p>Search by local plant name, compare 59 essential oil measurements and trace each chemical profile to its published study.</p><small>Python / scikit-learn / JavaScript</small>
+ <div class="project-links"><a class="project-link" href="https://dakeshra.github.io/herbarium-atlas/">Live demo ↗</a><a class="project-link" href="https://github.com/daKeshra/herbarium-atlas">Repository ↗</a></div></div></article>
 <article class="project-card" data-category="Security">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Reading network packets"><img loading="lazy" src="img/previews/packet-demo.png" alt="Offline packet analyzer with five simulated packets"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>09 / Security</span><strong>Offline lab</strong></div>
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Reading network packets"><img loading="lazy" src="img/previews/packet-demo.png" alt="Offline packet analyzer with five simulated packets"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Security</span><strong>Offline lab</strong></div>
  <div class="project-content"><h3>Reading network packets</h3><p>Inspect protocol fields in synthetic packets and test UDP and ARP parsing without capturing live traffic.</p><small>Python / Scapy / Flask</small>
  <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/packet-analyzer">Repository ↗</a></div></div></article>
-<article class="project-card" data-category="Analytics">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of What tracks store sales?"><img loading="lazy" src="img/previews/store-analysis.svg" alt="Sales plotted against daily customer counts across 896 stores"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>10 / Analytics</span><strong>896 stores</strong></div>
- <div class="project-content"><h3>What tracks store sales?</h3><p>Daily footfall showed almost no linear relationship with sales in this sample. Compare floor area and inventory alongside it.</p><small>Python / Statistics</small>
- <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/store-analysis/blob/main/REPORT.md">Read report ↗</a><a class="project-link" href="https://github.com/daKeshra/store-analysis">Repository ↗</a></div></div></article>
+<article class="project-card" data-category="Machine learning">
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of MovieLens recommendations"><img loading="lazy" src="img/previews/movielens-recsys.svg" alt="Example cosine similarity matrix for four films"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Machine learning</span><strong>Item similarity</strong></div>
+ <div class="project-content"><h3>MovieLens recommendations</h3><p>Compare movies using shared ratings. A sparse matrix keeps repeat ratings from inflating the scores.</p><small>Python / SciPy / scikit-learn</small>
+ <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/movielens-recsys">Repository ↗</a></div></div></article>
 <article class="project-card" data-category="Software">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Smart meter operations"><img loading="lazy" src="img/smart-meter.png" alt="Smart meter management landing page"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>11 / Software</span><strong>UI prototype</strong></div>
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Smart meter operations"><img loading="lazy" src="img/smart-meter.png" alt="Smart meter management landing page"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Software</span><strong>UI prototype</strong></div>
  <div class="project-content"><h3>Smart meter operations</h3><p>Explore a simulated utility management interface for meters, customers, devices and alerts. Includes local setup instructions.</p><small>React / TypeScript / Vite</small>
  <div class="project-links"><a class="project-link" href="https://smart-meter-management.netlify.app/">Live demo ↗</a><a class="project-link" href="https://github.com/daKeshra/smart-meter-management">Repository ↗</a></div></div></article>
 <article class="project-card" data-category="Research">
- <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Malaria across borders"><img loading="lazy" src="img/previews/clinical-trial-analytics.png" alt="Malaria study counts and country rankings"><span aria-hidden="true">⤢</span></button><div class="folio-head"><span>12 / Research</span><strong>351 studies</strong></div>
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Malaria across borders"><img loading="lazy" src="img/previews/clinical-trial-analytics.png" alt="Malaria study counts and country rankings"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Research</span><strong>351 studies</strong></div>
  <div class="project-content"><h3>Malaria across borders</h3><p>See why counting each African country separately turns 351 studies into 466 entries in the 2015–2024 cohort.</p><small>SQLite / Python / JavaScript</small>
  <div class="project-links"><a class="project-link" href="https://dakeshra.github.io/clinical-trial-analytics/">Live demo ↗</a><a class="project-link" href="https://github.com/daKeshra/clinical-trial-analytics">Repository ↗</a></div></div></article>
-</div><nav class="folio-more" aria-label="Additional work">More work <a href="https://dakeshra.github.io/audiotech/">Audiotech</a> <a href="https://github.com/daKeshra/finance-app">Finance API</a> <a href="https://github.com/daKeshra/detecting-vitaminD-deficiency">Vitamin D analysis</a> <a href="https://www.baeldung.com/author/keshradamora">SQL articles</a></nav></div></section>
+<article class="project-card" data-category="Analytics">
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Would you fly again?"><img loading="lazy" src="img/previews/scraping-airline-reviews.svg" alt="Recommendation rates for four airlines"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Analytics</span><strong>4,527 reviews</strong></div>
+ <div class="project-content"><h3>Would you fly again?</h3><p>Compare recommendations with ratings across 25 airlines after reconciling two overlapping exports.</p><small>Python / CSV</small>
+ <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/scraping-airline-reviews/blob/main/README.md">Read report ↗</a><a class="project-link" href="https://github.com/daKeshra/scraping-airline-reviews">Repository ↗</a></div></div></article>
+<article class="project-card" data-category="Analytics">
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of Customer banking activity"><img loading="lazy" src="img/previews/DataAnalytics-Assessment.svg" alt="SQL boundary test with 9.5 monthly transactions"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Analytics</span><strong>4 SQL reports</strong></div>
+ <div class="project-content"><h3>Customer banking activity</h3><p>Identify funded plans, group customers by transaction frequency and explore inactivity and estimated lifetime value.</p><small>MySQL / SQLite fixtures</small>
+ <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/DataAnalytics-Assessment">Repository ↗</a></div></div></article>
+<article class="project-card" data-category="Analytics">
+ <button type="button" class="work-shot" aria-haspopup="dialog" aria-label="Enlarge preview of What tracks store sales?"><img loading="lazy" src="img/previews/store-analysis.svg" alt="Sales plotted against daily customer counts across 896 stores"><span aria-hidden="true">↗</span></button><div class="folio-head"><span>Analytics</span><strong>896 stores</strong></div>
+ <div class="project-content"><h3>What tracks store sales?</h3><p>Daily footfall showed almost no linear relationship with sales in this sample. Compare floor area and inventory alongside it.</p><small>Python / Statistics</small>
+ <div class="project-links"><a class="project-link" href="https://github.com/daKeshra/store-analysis/blob/main/REPORT.md">Read report ↗</a><a class="project-link" href="https://github.com/daKeshra/store-analysis">Repository ↗</a></div></div></article>
+    </div>
+    <div class="more-work"><div><h3>Other things I've built</h3></div><div class="more-links"><a href="https://dakeshra.github.io/audiotech/">Audiotech ↗</a><a href="https://github.com/daKeshra/finance-app">Finance API ↗</a><a href="https://github.com/daKeshra/detecting-vitaminD-deficiency">Vitamin D analysis ↗</a><a href="https://github.com/daKeshra">All repositories ↗</a></div></div>
+  </section>
 
-    <!-- Speaking Section -->
-    <section class="speaking section" id="speaking">
-        <div class="container">
-            <div class="section-title">
-                <h2>Speaking Engagements</h2>
-            </div>
-            <div class="speaking-grid">
-                <!-- Speaking 1 -->
-                <div class="speaking-card">
-                    <div class="speaking-image">
-                        <img src="img/django-girls-2023.jpg" alt="Conference presentation" >
-                    </div>
-                    <div class="speaking-content">
-                        <span class="speaking-event">Django Girls 2023</span>
-                        <h3>Building and deploying a web application with Django</h3>
-                        <div class="speaking-meta">
-                            <span>📍 Eket, Akwa Ibom State</span>
-                            <span>👥 50+ Attendees</span>
-                        </div>
-                    </div>
-                </div>
+  <section class="section wrap" id="about">
+    <div class="section-heading"><div><h2>About me</h2></div></div>
+    <div class="about-grid">
+      <div class="about-copy"><p class="lead">My background is in computer science, and I enjoy working on problems that combine research and engineering.</p><p>I have worked in software development, data analysis, research and technical education. I’m particularly interested in model evaluation, AI agent oversight and defensive security.</p><p>In 2024, I led a team delivering AI training to over 800 students across eight schools. We brought internet access and power to schools that lacked those resources so students could participate.</p><a class="text-link" href="https://www.linkedin.com/in/damilare-keshinro/">More about my background ↗</a></div>
+      <div class="focus-card"><div class="focus-top"><span class="eyebrow">Areas of interest</span></div><div class="focus-list"><div><div><h3>AI &amp; research</h3><p>Model evaluation, multilingual data, experimental design.</p></div></div><div><div><h3>Software engineering</h3><p>Backends, APIs, data pipelines and responsive interfaces.</p></div></div><div><div><h3>Defensive security</h3><p>Log analysis, network traffic and trustworthy monitoring.</p></div></div></div></div>
+    </div>
+    <div id="skills" class="skills-band"><div><h3>Technologies I work with</h3></div><div class="tag-list"><span>Python</span><span>SQL</span><span>JavaScript</span><span>TypeScript</span><span>Django</span><span>FastAPI</span><span>Flask</span><span>React</span><span>Pandas</span><span>scikit-learn</span><span>Elastic</span><span>Scapy</span><span>PostgreSQL</span><span>SQLite</span><span>Git</span></div></div>
+  </section>
 
-                <!-- Speaking 1.1 -->
-                <div class="speaking-card">
-                    <div class="speaking-image">
-                        <img src="img/django-girls-2024.jpg" alt="Conference presentation" >
-                    </div>
-                    <div class="speaking-content">
-                        <span class="speaking-event">Django Girls Workshop 2024</span>
-                        <h3>Building and deploying your own web application with Django</h3>
-                        <div class="speaking-meta">
-                            <span>📍 Eket, Akwa Ibom State</span>
-                            <span>👥 100+ Attendees</span>
-                        </div>
-                    </div>
-                </div>
+  <section class="section wrap" id="experience">
+    <div class="section-heading"><div><h2>Experience</h2></div></div>
+    <div class="experience-list"><article class="experience-row"><span class="date">2024 – Present</span><div><h3>Data Scientist</h3><p class="company">nxtCRO</p></div><p class="experience-detail">Data science initiatives, machine learning models and cross-functional research programs.</p></article><article class="experience-row"><span class="date">2025 – Present</span><div><h3>Head of AI Translations</h3><p class="company">Tonative</p></div><p class="experience-detail">Multilingual NLP and African-language dataset contributions, including Afri-XNLI+.</p></article><article class="experience-row"><span class="date">2025</span><div><h3>Backend Developer</h3><p class="company">iSentry Technologies</p></div><p class="experience-detail">Software development and security-oriented technical projects.</p></article><article class="experience-row"><span class="date">2023 – 2025</span><div><h3>Data analytics facilitator</h3><p class="company">Africinnovate</p></div><p class="experience-detail">Technical facilitation, data analysis and practical learning.</p></article><article class="experience-row"><span class="date">2024 – 2025</span><div><h3>Technical Writer</h3><p class="company">Baeldung</p></div><p class="experience-detail">Published technical tutorials on SQL and computer science.</p></article><article class="experience-row"><span class="date">2022 – 2023</span><div><h3>Research Assistant</h3><p class="company">Livingston Research</p></div><p class="experience-detail">Research in machine learning, data science and analytical problem-solving.</p></article></div>
+  </section>
 
+  <section class="section wrap" id="writing">
+    <div class="section-heading"><div><h2>Writing &amp; research</h2></div><p>Selected publications and open research contributions.</p></div>
+    <div class="writing-grid">
+      <article class="writing-card"><span class="eyebrow">BAELDUNG / SQL</span><h3>Getting Multiple Counts With One Query</h3><p>A practical guide to aggregating multiple conditions in SQL.</p><a class="text-link" href="https://www.baeldung.com/sql/multiple-counts-single-query">Read article ↗</a></article>
+      <article class="writing-card"><span class="eyebrow">BAELDUNG / AI</span><h3>Text Summarization With LangChain</h3><p>A technical tutorial on using LangChain for text summarization.</p><a class="text-link" href="https://www.baeldung.com/cs/langchain-text-summarize">Read article ↗</a></article>
+      <article class="writing-card"><span class="eyebrow">DATASET CONTRIBUTION</span><h3>Afri-XNLI+</h3><p>Contributions to Hausa and Luo translations for a multilingual natural-language inference dataset.</p><a class="text-link" href="https://hdl.handle.net/20.500.12185/695">View dataset record ↗</a></article>
+    </div><a class="text-link writing-all" href="https://www.baeldung.com/author/keshradamora">All published tutorials ↗</a>
+  </section>
 
-                <!-- Speaking 1.2 -->
-                <div class="speaking-card">
-                    <div class="speaking-image">
-                        <img src="img/devfest-eket-2024.jpg" alt="Google Developer Festival" id="speaking-img-2">
-                    </div>
-                    <div class="speaking-content">
-                        <span class="speaking-event">Google Developer Festival 2024</span>
-                        <h3>From Data to AI: The oracle of the past, the answer to prophecy of the future.</h3>
-                        <div class="speaking-meta">
-                            <span>📍 Eket, Akwa Ibom State</span>
-                            <span>👥 300+ Attendees</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Speaking 3 -->
-                <div class="speaking-card">
-                    <div class="speaking-image">
-                        <img src="img/ExperienceAI.jpeg" alt="Panel discussion" >
-                    </div>
-                    <div class="speaking-content">
-                        <span class="speaking-event">Women Tech Makers: Experience AI 2024</span>
-                        <h3>Expeience AI 2024:Building your own machine learning model for kids.</h3>
-                        <div class="speaking-meta">
-                            <span>📍 Eket, Akwa Ibom State</span>
-                            <span>👥 1000+ Attendees</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Speaking 3 -->
-                <div class="speaking-card">
-                    <div class="speaking-image">
-                        <img src="img/Pre-devfest-0005.JPG" alt="Panel discussion" >
-                    </div>
-                    <div class="speaking-content">
-                        <span class="speaking-event">Pre-devfest Workshop 2025</span>
-                        <h3>Building your own AI content generator with Gemini API.</h3>
-                        <div class="speaking-meta">
-                            <span>📍 Eket, Akwa Ibom State</span>
-                            <span>👥 70+ Attendees</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Speaking 3 -->
-                <div class="speaking-card">
-                    <div class="speaking-image">
-                        <img src="img/nxtcro-2025.jpeg" alt="Panel discussion" >
-                    </div>
-                    <div class="speaking-content">
-                        <span class="speaking-event">nxtCRO 2025</span>
-                        <h3>Clinical Trials in Underserved Populations: Barriers & Strategies for Inclusion</h3>
-                        <div class="speaking-meta">
-                            <span>📍 Unilag, Lagos State</span>
-                            <span>👥 100+ Attendees</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="experience section" id="experience">
-        <div class="container">
-            <div class="section-title">
-                <h2>Professional Experience</h2>
-            </div>
-            <div class="timeline">
-                <!-- Experience 1 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2024 - Present</span>
-                        <h3>Data Scientist</h3>
-                        <p class="timeline-company">nxtCR0</p>
-                        <p>
-                            Leading data science initiatives and managing cross-functional programs.
-                            Developing ML models and managing a cross-functional team.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Experience 2 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2025 - Present</span>
-                        <h3>Head of AI Translations</h3>
-                        <p class="timeline-company">Tonative</p>
-                        <p>
-                            Built scalable backend systems and performed data analysis to drive business decisions.
-                            Reduced API response time by 60% and implemented real-time analytics.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Experience 3 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2025</span>
-                        <h3>Backend Developer</h3>
-                        <p class="timeline-company">iSentry Technologies</p>
-                        <p>
-                            Built scalable backend systems and performed data analysis to drive business decisions.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Experience 4 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2023 - 2025</span>
-                        <h3>Data analytics facilitator</h3>
-                        <p class="timeline-company">Africinnovate</p>
-                        <p>
-                            Conducted data analysis and provided insights to inform business decisions.
-
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Experience 5 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2024 - 2025</span>
-                        <h3>Technical Writer For SQL</h3>
-                        <p class="timeline-company">Baeldung</p>
-                        <p>
-                            Wrote technical articles and tutorials on SQL.
-                            Enhanced data storytelling clarity for readers and professionals.
-                            Delivered optimized SQL queries with practical business applications.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2022 - 2023</span>
-                        <h3>Researcher Assistant</h3>
-                        <p class="timeline-company">Livingston Research</p>
-                        <p>
-                            Conducted research in machine learning and data science.
-                            Integrated visual storytelling to enhance research impact.
-                            Solve clients' business problems using analytics and predictive machine learning
-                            methods.
-                            Trained models on business data to predict outcomes with up to 95%
-                            accuracy.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact section" id="contact">
-        <div class="container">
-            <div class="section-title">
-                <h2>Get In Touch</h2>
-            </div>
-            <div class="contact-content">
-                <form class="contact-form" id="contact-form">
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
-
-                <div class="contact-socials">
-                    <a href="https://linkedin.com/in/damilare-keshinro" class="social-link" aria-label="LinkedIn"
-                        target="_blank">💼</a>
-                    <a href="https://github.com/daKeshra" class="social-link" aria-label="GitHub" target="_blank">💻</a>
-                    <!-- <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank">🐦</a> -->
-                    <a href="mailto:keshradamora@gmail.com" class="social-link" aria-label="Email">📧</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Damilare Keshinro. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-<dialog id="work-view" aria-labelledby="work-title"><header><h2 id="work-title"></h2><button type="button" aria-label="Close preview">×</button></header><img alt=""></dialog>
-<script>
-(()=>{
-const view=document.getElementById('work-view'),image=view.querySelector('img');
-for(const b of document.querySelectorAll('.work-shot')){
- b.addEventListener('click',()=>{
- const pic=b.querySelector('img');
- image.src=pic.src;image.alt=pic.alt;
- view.querySelector('h2').textContent=b.closest('article').querySelector('h3').textContent;
- view.showModal();
- });
-}
-view.querySelector('button').onclick=()=>view.close();
-view.onclick=e=>{if(e.target===view)view.close()};
-})();
-</script></body>
-
-</html>
+  <section class="section wrap" id="speaking">
+    <div class="section-heading"><div><h2>Speaking &amp; community</h2></div><p>Workshops, technical talks and community-led learning in Nigeria.</p></div>
+    <div class="speaking-grid"><article class="speaking-card"><img src="img/optimized/django-2023.webp" loading="lazy" width="960" height="640" alt="Django workshop photo"><div class="speaking-content"><span class="eyebrow">Django Girls 2023</span><h3>Building and deploying a web application with Django</h3><p>Eket, Akwa Ibom State</p></div></article><article class="speaking-card"><img src="img/optimized/django-2024.webp" loading="lazy" width="960" height="640" alt="Django Girls workshop photo"><div class="speaking-content"><span class="eyebrow">Django Girls Workshop 2024</span><h3>Building and deploying your own web application with Django</h3><p>Eket, Akwa Ibom State</p></div></article><article class="speaking-card"><img src="img/optimized/devfest-2024.webp" loading="lazy" width="960" height="640" alt="DevFest presentation photo"><div class="speaking-content"><span class="eyebrow">Google Developer Festival 2024</span><h3>From Data to AI: The oracle of the past, the answer to prophecy of the future</h3><p>Eket, Akwa Ibom State</p></div></article><article class="speaking-card"><img src="img/optimized/experience-ai.webp" loading="lazy" width="960" height="640" alt="Experience AI workshop photo"><div class="speaking-content"><span class="eyebrow">Women Tech Makers: Experience AI 2024</span><h3>Building your own machine learning model for kids</h3><p>Eket, Akwa Ibom State</p></div></article><article class="speaking-card"><img src="img/optimized/pre-devfest-2025.webp" loading="lazy" width="960" height="640" alt="Pre-DevFest workshop photo"><div class="speaking-content"><span class="eyebrow">Pre-DevFest Workshop 2025</span><h3>Building your own AI content generator with Gemini API</h3><p>Eket, Akwa Ibom State</p></div></article><article class="speaking-card"><img src="img/optimized/nxtcro-2025.webp" loading="lazy" width="960" height="640" alt="nxtCRO presentation photo"><div class="speaking-content"><span class="eyebrow">nxtCRO 2025</span><h3>Clinical trials in underserved populations: barriers and strategies for inclusion</h3><p>Unilag, Lagos State</p></div></article></div>
+  </section>
+  <section class="section wrap contact" id="contact">
+    <div class="contact-panel">
+      <div><h2>Get in touch</h2><p>I’m available for software, data and cybersecurity roles, research collaborations and technical writing. You can reach me directly by email.</p><a class="button button-primary" href="mailto:keshradamora@gmail.com">Email me <span aria-hidden="true">↗</span></a><div class="contact-links"><a href="https://www.linkedin.com/in/damilare-keshinro/">LinkedIn ↗</a><a href="https://github.com/daKeshra">GitHub ↗</a></div></div>
+      <form id="contact-form" name="contact" class="contact-form" aria-label="Send a message" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="bot-field" hidden><label>Leave this blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <h3>Send a message</h3><p>Leave your email address and a message so I can reply.</p>
+        <label for="name">Name</label><input id="name" name="name" autocomplete="name" required maxlength="100" placeholder="Your name">
+        <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@example.com">
+        <label for="message">Message</label><textarea id="message" name="message" rows="4" required maxlength="1800" placeholder="Tell me a little about what you're working on."></textarea>
+        <button class="button button-outline" type="submit">Send message <span aria-hidden="true">↗</span></button>
+        <p class="form-status" aria-live="polite" id="form-status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer"><p>© <span id="year">2026</span> Damilare Keshinro</p><a href="#home">Back to top ↑</a></footer>
+<dialog id="work-view" aria-labelledby="work-title"><div class="dialog-head"><h2 id="work-title">Project preview</h2><button type="button" id="close-preview" aria-label="Close preview">×</button></div><img alt=""></dialog>
+</body></html>
